@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 a0557be3b45dcca682d0b04bb50bd931ae441ddf Harshith <harshithnookala07@gmail.com> 1774884492 +0530	commit (initial): Initial commit
+a0557be3b45dcca682d0b04bb50bd931ae441ddf a0557be3b45dcca682d0b04bb50bd931ae441ddf Harshith <harshithnookala07@gmail.com> 1774884760 +0530	Branch: renamed refs/heads/master to refs/heads/main
+a0557be3b45dcca682d0b04bb50bd931ae441ddf e50211155cf63313985836707ed94e63fef78bb4 Harshith <harshithnookala07@gmail.com> 1774885335 +0530	commit: Removed unnecessary files and added gitignore
+e50211155cf63313985836707ed94e63fef78bb4 e48bd6c54f67d4b1c56b465c1219835e22aae582 Harshith <harshithnookala07@gmail.com> 1774885448 +0530	pull origin main --allow-unrelated-histories: Merge made by the 'ort' strategy.
